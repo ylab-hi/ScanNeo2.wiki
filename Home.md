@@ -1,10 +1,6 @@
-asad
 # What is Scanneo2
 
-
-## 
 Scanneo2 is a snakemake workflow for detecting neoantigens from multiple sources. These include
-- 
 
 
 # Installation & Usage
