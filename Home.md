@@ -37,13 +37,13 @@ Snakedeploy will create two folders `workflow` and `config`. The former contains
 
 ## Configuration
 
-To configure this workflow, modify config/config.yaml according to your needs, following the explanations provided in the file.
+To configure this workflow, modify config/config.yaml according to your needs, following the explanations provided in the file. It is to be noted that each parameter can also be specified over the command line.
 
-## Run
+## Usage
 
 Given that the workflow has been properly deployed and configured, it can be executed as follows.
 
-Fow running the workflow while deploying any necessary software via conda (using the [Mamba package manager](https://github.com/mamba-org/mamba) by default), run Snakemake with
+For running the workflow while deploying any necessary software via conda (using the [Mamba package manager](https://github.com/mamba-org/mamba) by default), run Snakemake with
 
 snakemake --cores all --use-conda 
 
