@@ -33,7 +33,7 @@ Snakedeploy will create two folders `workflow` and `config`. The former contains
 
 ## Configuration
 
-To configure this workflow, modify config/config.yaml according to your needs, following the explanations provided in the file. It is to be noted that each parameter can also be specified over the command line.
+To configure this workflow, modify config/config.yaml according to your needs, following the explanations provided in the file. It is to be noted that each parameter can also be specified over the command line. For a detailed description of the parameters, please refer to [this page](https://github.com/ylab-hi/ScanNeo2/wiki/Configuration).
 
 ## Usage
 
