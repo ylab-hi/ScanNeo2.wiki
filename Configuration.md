@@ -1,3 +1,8 @@
+# Config File
+
+
+
+
 In the following the parameters in the `config.yml` are discussed. In principle, the `config.yml` consists of the main blocks data, preproc,...
 
 
@@ -31,7 +36,7 @@ In the `dnaseq` and `rnaseq` block, the paths to the sequencing reads is specifi
 
 
 
-
+# Commandline
 
 
 
