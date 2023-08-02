@@ -12,7 +12,7 @@ Scanneo2 requires snakemake and snakedeploy which are most easily installed usin
 
 Simply, run
 ```
-mamba env create --file https://
+mamba env create --file https://raw.githubusercontent.com/ylab-hi/ScanNeo2/main/environment.yml
 mamba activate scanneo2
 ```
 
@@ -33,7 +33,7 @@ Snakedeploy will create two folders `workflow` and `config`. The former contains
 
 ## Configuration
 
-To configure this workflow, modify config/config.yaml according to your needs, following the explanations provided in the file. It is to be noted that each parameter can also be specified over the command line. For a detailed description of the parameters, please refer to [this page](https://github.com/ylab-hi/ScanNeo2/wiki/Configuration).
+To configure this workflow, modify [config/config.yaml](https://github.com/ylab-hi/ScanNeo2/blob/main/config/config.yaml) according to your needs, following the explanations provided in the file. It is to be noted that each parameter can also be specified over the command line. For a detailed description of the parameters, please refer to section about the [configuration](https://github.com/ylab-hi/ScanNeo2/wiki/Configuration) in the wiki. Different locations of configuration files can be specified using `--configfile config.yaml`. In addition, the paramters can also be specified using the command line such as `--config parameter=value`. 
 
 ## Usage
 
@@ -41,43 +41,11 @@ Given that the workflow has been properly deployed and configured, it can be exe
 
 For running the workflow while deploying any necessary software via conda (using the [Mamba package manager](https://github.com/mamba-org/mamba) by default), run Snakemake with
 
+```
 snakemake --cores all --use-conda 
+```
 
 Snakemake will automatically detect the main Snakefile in the workflow subfolder and execute the workflow module that has been defined by the deployment
-
-
-
-
-
-
-## Conda
-
-Install snakemake using conda
-
-```
-conda install -c bioconda snakemake
-```
-
-
-
-## Configuration
-
-Scanneo2 requires `snakemake` and `snakedeploy`. For that, we provide 
-
-
-
-Scanneo2 can be conveniently configured using the configuration file that is located in `./config/config.yml`. In addition, the parameters can be specified in the function 
-
-
-## Usage
-
-Scanneo2 can be executed by setting 
-
-```
-snakemake --cores N -s workflow/Snakemake
-```
-
-
 
 
 
