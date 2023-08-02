@@ -1,42 +1,45 @@
 # Config File
 
+In the following the parameters in the `config.yml` are discussed. In principle, the `config.yml` consists of different blocks.
 
+## GENERAL
+On the top level, the parameters are applied system-wide when applicable. The include the number of cores (`threads`), the mapping quality (`mapq`), and the average Phred scores (`basequal`). 
 
+```
+threads: 30
+mapq: 30  
+basequal: 
+```
 
-In the following the parameters in the `config.yml` are discussed. In principle, the `config.yml` consists of the main blocks data, preproc,...
+## DATA
 
-
-
-## data block
-
-The `data` block is the top-level structure that contains the sequencing reads which are specified as the indented blocks `name`, `dnaseq`, and `rnaseq`. 
+The `data` block contains the sequencing reads which are specified as the indented blocks `name`, `dnaseq`, and `rnaseq`. 
 
 ```
 data:
   name: <name/of/sample> 
   dnaseq:
-    rep1: <path/to/dnaseq/reads1> [path/to/dnaseq/reads2]
-    rep2: <path/to/dnaseq/reads1> [path/to/dnaseq/reads2]
+    <group1>: <path/to/dnaseq/reads1> [path/to/dnaseq/reads2]
+    <group2>: <path/to/dnaseq/reads1> [path/to/dnaseq/reads2]
   rnaseq:
-    rep1: <path/to/rnaseq/reads1> [path/to/rnaseq/reads2]
+    <group1>: <path/to/rnaseq/reads1> [path/to/rnaseq/reads2]
+  normal: <group2>
 ```
-The `name` key-value pair contains the name of the sample. This is also the name of the folder in which the results of the analysis are stored (e.g., `results/<name/of/sample>`). The blocks `dnaseq` and `rnaseq` specify the paths to the sequencing reads. Here, the key-value pairs 
+The `name` key-value pair contains the name of the sample. This is also the name of the folder in which the results of the analysis are stored (e.g., `results/<name/of/sample>`). The blocks `dnaseq` and `rnaseq` specify the paths to the sequencing reads. In the `<group1>:<path/to/dnaseq/data>` key-value pair, the path to the DNA-seq data is defined. This can be either in `.bam` or `.fastq`. In the case of paired-end reads, forward and reverse read need to be separated by space. In a similar manner, `rnaseq: <path/to/rnaseq/data>` defines the RNA-seq data. `Scanneo2` allows to specify multiple samples, using the same identation within the `dnaseq` or `rnaseq` blocks (e.g., <group1>). These can correspond to readgroups or conditions. In addition, `normal` allows to specify normal samples but is not used currently. `Scanneo2` operates on both RNA-seq and DNA-seq is provided, but in principle also works with either DNA-seq or RNA-seq data. However, providing only DNA-seq data is restricted to detecting indels and snvs. 
 
+## PRE-PROCESSING
 
-In the `dnaseq` and `rnaseq` block, the paths to the sequencing reads is specified. 
+```
+preproc: 
+  activate: true  
+  minlen: 10
+  slidingwindow:
+    activate: true
+    wsize: 3
+```
 
+ScanNeo2 provides an optional pre-processing procedure that is only applied on raw sequencing data. Here, `activate: true` enables the pre-processing, that can be combined with a window trimming from the 3'-end with a defined window size (`wsize`).  Other parameters include the minimum length of the sequencing reads (`minlen`). 
 
-<path/to/dnaseq/data>` key-value pair the path to the DNA-seq data is defined. This can be either in `.bam` or `.fastq`. In the case of paired-end reads, forward and reverse read need to be separated by space. In a similar manner, `rnaseq: <path/to/rnaseq/data>` defines the RNA-seq data. `Scanneo2` allows to specify multiple samples (replicates), using the same identation within the `dnaseq` or `rnaseq` blocks. It is to be noted that these replicates (Here: `rep1`, `rep2`) can be user defined 
-
-
-
-
-
-`Scanneo2` achieves best results when both the RNA-seq and DNA-seq is provided, but in principle also works with either DNA-seq or RNA-seq data. However, providing only DNA-seq data is restricted to detecting indels and snvs. 
-
-
-
-# Commandline
 
 
 
