@@ -40,6 +40,75 @@ preproc:
 
 ScanNeo2 provides an optional pre-processing procedure that is only applied on raw sequencing data. Here, `activate: true` enables the pre-processing, that can be combined with a window trimming from the 3'-end with a defined window size (`wsize`).  Other parameters include the minimum length of the sequencing reads (`minlen`). 
 
+## ALIGNMENT
+
+```
+align:
+  minovlps: 10
+  chimsegmin: 20
+  chimoverhang: 10
+  chimmax: 50
+  chimmaxdrop: 30
+
+```
+
+## VARIANT CALLING
+
+### ALTERNATIVE SPLICING
+
+```
+altsplicing:
+  activate: true 
+  confidence: 3  
+  iterations: 5 
+  edgelimit: 250  
+```
+
+### EXITRON SPLICING
+```
+exitronsplicing:
+  activate: true 
+  ao: 3  
+  pso: 0.05  
+```
+
+### GENE FUSION
+```
+genefusion:
+  activate: true 
+  maxevalue: 0.3
+  suppreads: 2  
+  maxsuppreads: 1000
+  maxidentity: 0.3  
+  hpolymerlen: 6  
+  readthroughdist: 10000  
+  minanchorlen: 20  
+  splicedevents: 4  
+  maxkmer: 0.6  
+  fraglen: 200 
+  maxmismatch: 0.01
+```
+
+### INDELs/SNVs
+```
+indel:
+  activate: true 
+  mode: BOTH  
+  strategy: OPTIMAL_F_SCORE # OPTIMAL_F_SCORE, FALSE_DISCOVERY_RATE, CONSTANT 
+  fscorebeta: 1.0  
+  fdr: 0.05  
+  sliplen: 8  
+  sliprate: 0.1  
+
+```
+
+## HLA GENOTYPING
+```
+hlatyping:
+  mode: RNA  # DNA, RNA or BOTH
+```
+
+
 
 
 
