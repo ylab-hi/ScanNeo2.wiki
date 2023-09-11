@@ -47,6 +47,9 @@ snakemake --cores all --use-conda --use-singularity
 
 Snakemake will automatically detect the main Snakefile in the workflow subfolder and execute the workflow module that has been defined by the deployment
 
+## Testdata
+
+Can be found at `.tests/integration`
 
 
 
