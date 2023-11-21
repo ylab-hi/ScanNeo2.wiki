@@ -32,6 +32,7 @@ results/<name/of/sample>
 
 This folder contains the results of the HLA genotyping. Here, the files `mhc-I.txt` and `mhc-II.txt` contain the alleles for MHC class I and class II, respectively.
 
+e.g., 
 ```
 HLA-A*68:01
 HLA-B*15:07
@@ -40,6 +41,8 @@ HLA-A*02:01
 HLA-C*03:03
 HLA-B*44:02
 ```
+
+Note: This is the same format as in 
 
 
 
