@@ -28,7 +28,9 @@ results/<name/of/sample>
 
 ### Pre-processed reads
 
+## HLA
 
+This folder contains the results of the HLA genotyping. Here, the files `mhc-I.tsv` and `mhc-II.tsv` contain the alleles for MHC class I and class II, respectively.
 
 ## ALIGNMENT
 
