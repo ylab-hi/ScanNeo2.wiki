@@ -30,7 +30,18 @@ results/<name/of/sample>
 
 ## HLA
 
-This folder contains the results of the HLA genotyping. Here, the files `mhc-I.tsv` and `mhc-II.tsv` contain the alleles for MHC class I and class II, respectively.
+This folder contains the results of the HLA genotyping. Here, the files `mhc-I.txt` and `mhc-II.txt` contain the alleles for MHC class I and class II, respectively.
+
+```
+HLA-A*68:01
+HLA-B*15:07
+HLA-C*07:04
+HLA-A*02:01
+HLA-C*03:03
+HLA-B*44:02
+```
+
+
 
 ## ALIGNMENT
 
