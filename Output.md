@@ -56,7 +56,11 @@ Note: This is the same format as in
 
 ### INDEL/SNVs
 
-### NEOANTIGEN PRIORIZATION
+### NEOANTIGEN PRIORITIZATION
+
+In the prioritization, the actual output files are generated which are located in `results/<sample_name>/prioritization/` and include the files `variant_effects.txt` and `neoepitopes.txt`.
+
+
 
 
 
