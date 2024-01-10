@@ -58,7 +58,14 @@ Note: This is the same format as in
 
 ### NEOANTIGEN PRIORITIZATION
 
-In the prioritization, the actual output files are generated which are located in `results/<sample_name>/prioritization/` and include the files `variant_effects.txt` and `neoepitopes.txt`.
+In the prioritization, the output files are generated in `results/<sample_name>/prioritization/` and include the files `variant_effects.txt` and `neoepitopes.txt`. The former is an intermediate file that contains the variants and their effects on the protein sequence. It can be used as a reference and provides more information about the variants. The following table describes its content.
+
+| Field         | Value     | Description |
+|--------------|-----------|------------|
+| chrom |asd         | The chromosome the variant is located. Note: In the case of a fusion event this |
+| Bananas      | **1.89**  | 5234       |
+
+
 
 
 
