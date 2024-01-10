@@ -58,7 +58,7 @@ Note: This is the same format as in
 
 ### NEOANTIGEN PRIORITIZATION
 
-In the prioritization, the output files are generated in `results/<sample_name>/prioritization/` and include the files `variant_effects.txt` and `neoepitopes.txt`. The former is an intermediate file that contains the variants and their effects on the protein sequence. It can be used as a reference and provides more information about the variants. The following table describes its content.
+In the prioritization, the output files are generated in `results/<name/of/sample>/prioritization/` and include the files `variant_effects.txt` and `neoepitopes.txt`. The former is an intermediate file that contains the variants and their effects on the protein sequence. It can be used as a reference and provides more information about the variants. The following table describes its content.
 
 | Field         | Value     | Description |
 |--------------|-----------|------------|
