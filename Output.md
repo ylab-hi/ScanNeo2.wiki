@@ -87,9 +87,7 @@ In the prioritization, the output files are generated in `results/<name/of/sampl
 
 ### chrome
 
-This is the chromosome in which the variant occurs. In the case of fusion events, this includes the start position of both fusion transcripts, separated by '|' (e.g., chr1|chr1). 
-
-
+Chromosome in which the variant occurs. In the case of fusion events, this describes the chromosome of both segments, separated by '|' (e.g., chr1|chr2)
 
 ### start 
 
