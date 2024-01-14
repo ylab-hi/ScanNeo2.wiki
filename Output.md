@@ -62,21 +62,28 @@ In the prioritization, the output files are generated in `results/<name/of/sampl
 
 | Field         | Value     | Description |
 |--------------|-----------|------------|
-| chrom | String | The chromosome where the variant is located |
-| start | Number | The start position        |
-
-
-
-
-
-chrom   start   end     gene_id gene_name       transcript_id   source  group   var_type        wt_subsemt_subseq        var_start       aa_var_start    aa_var_end      vaf     ao      dp      TPM     NMD     PTC_dist_ejc     PTC_exon_number NMD_escape_rule
-
-
-
-
-
-
-chrom   start   end     allele  gene_id gene_name       transcript_id   source  group   var_type        var_start        wt_epitope_seq  wt_epitope_ic50 wt_epitope_rank mt_epitope_seq  mt_epitope_ic50 mt_epitope_rank  vaf     supporting      TPM     agretopicity    NMD     PTC_dist_ejc    PTC_exon_number NMD_escape_rule
+| chrom | String | Chromosome in which the variant is located |
+| start | Number | Start position of the variant |
+| end | Number | End position of the variant |
+| gene_id | String | Gene ID the variant occurs in |
+| gene_name | String | Corresponding gene name the variant occurs in |
+| transcript_id | String | Correspond transcript id in the variant occurs in |
+| source | String | The source of the variant (e.g., SNV, Indel,..) | 
+| group | String | The group of the variant |
+| var_type | String | The effect of the variant (e.g., inframe deletion,...) |
+| wt_subseq | String | Wildtype protein sequence (flanking left and right) of the variant |
+| mt_subseq | String | Mutant protein sequence (flanking left and right) of the variant |
+| var_start | Number | 0-based start position of the variant in the annotation |
+| aa_var_start | Start position (0-based) of the variant within the subsequence |
+| aa_var_end | Start position (0-based) of the variant within the subsequence |
+| vaf | Float | Corresponding variant allele frequency (if available) | 
+| ao | Float | Observed alleles/reads that support the variant |
+| dp | Float | Sequencing depth at the position of the variant |
+| TPM | Float | Transcript per Million (TPM) for the corresponding transcript |
+| NMD | String | Indicates if the variant is involved in the nonsense-mediated decay (NMD) pathway |
+| PTC_dist_ejc | Distance of the premature stop codon (PTC) to the next exon junction |
+| PTC_exon_number | Exon number the PTC occurs in |
+| NMD_escape_rule | Rule used to escape the NMD pathway (if applicable) |
 
 
 
