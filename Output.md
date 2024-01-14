@@ -85,8 +85,11 @@ In the prioritization, the output files are generated in `results/<name/of/sampl
 | PTC_exon_number | Integer | Exon number the PTC occurs in |
 | NMD_escape_rule | Integer | Rule used to escape the NMD pathway (if applicable) |
 
-
 ### chrome
+
+This is the chromosome in which the variant occurs. In the case of fusion events, this includes the start position of both fusion transcripts, separated by '|' (e.g., chr1|chr1). 
+
+
 
 ### start 
 
