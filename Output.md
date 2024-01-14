@@ -62,7 +62,7 @@ In the prioritization, the output files are generated in `results/<name/of/sampl
 
 | Field         | Value     | Description |
 |--------------|-----------|------------|
-| chrom | String | Chromosome in which the variant is located |
+| chrom | String | Chromosome in which the variant occurs. In the case of fusion events, this describes the chromosome of both segments, separated by '|' (e.g., chr1|chr2) |
 | start | Number | Start position of the variant |
 | end | Number | End position of the variant |
 | gene_id | String | Gene ID the variant occurs in |
@@ -90,6 +90,9 @@ In the prioritization, the output files are generated in `results/<name/of/sampl
 Chromosome in which the variant occurs. In the case of fusion events, this describes the chromosome of both segments, separated by '|' (e.g., chr1|chr2)
 
 ### start 
+
+Reference position (0-based) of the variant. In the case of fusion events, this describes the start position of 
+
 
 ### end 
 
