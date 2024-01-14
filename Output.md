@@ -58,12 +58,21 @@ Note: This is the same format as in
 
 ### NEOANTIGEN PRIORITIZATION
 
-In the prioritization, the output files are generated in `results/<name/of/sample>/prioritization/` and include the files `variant_effects.txt` and `neoepitopes.txt`. The former is an intermediate file that contains the variants and their effects on the protein sequence. It can be used as a reference and provides more information about the variants. The following table describes its content.
+In the prioritization, the output files are generated in `results/<name/of/sample>/prioritization/` and include `variant_effects.txt` and individual files for predicted MHC classes (e.g., `mhc-I_neoepitopes.txt` and `mhc-II_neoepitopes.txt`). The former is an intermediate file that contains the variants and their effects on the protein sequence. It can be used as a reference and provides more information about the variants. The following table describes its content.
 
 | Field         | Value     | Description |
 |--------------|-----------|------------|
-| chrom | | The chromosome the variant is located. Note: In the case of a fusion event this |
-| Bananas      | **1.89**  | 5234       |
+| chrom | The chromosome where the variant is located |
+| start | **1.89**  | 5234       |
+
+
+
+
+
+chrom   start   end     gene_id gene_name       transcript_id   source  group   var_type        wt_subsemt_subseq        var_start       aa_var_start    aa_var_end      vaf     ao      dp      TPM     NMD     PTC_dist_ejc     PTC_exon_number NMD_escape_rule
+
+
+
 
 
 
