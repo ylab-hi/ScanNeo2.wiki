@@ -74,16 +74,16 @@ In the prioritization, the output files are generated in `results/<name/of/sampl
 | wt_subseq | String | Wildtype protein sequence (flanking left and right) of the variant |
 | mt_subseq | String | Mutant protein sequence (flanking left and right) of the variant |
 | var_start | Number | 0-based start position of the variant in the annotation |
-| aa_var_start | Start position (0-based) of the variant within the subsequence |
-| aa_var_end | Start position (0-based) of the variant within the subsequence |
+| aa_var_start | Integer | Start position (0-based) of the variant within the subsequence |
+| aa_var_end | Integer | Start position (0-based) of the variant within the subsequence |
 | vaf | Float | Corresponding variant allele frequency (if available) | 
 | ao | Float | Observed alleles/reads that support the variant |
 | dp | Float | Sequencing depth at the position of the variant |
 | TPM | Float | Transcript per Million (TPM) for the corresponding transcript |
 | NMD | String | Indicates if the variant is involved in the nonsense-mediated decay (NMD) pathway |
-| PTC_dist_ejc | Distance of the premature stop codon (PTC) to the next exon junction |
-| PTC_exon_number | Exon number the PTC occurs in |
-| NMD_escape_rule | Rule used to escape the NMD pathway (if applicable) |
+| PTC_dist_ejc | Integer | Distance of the premature stop codon (PTC) to the next exon junction |
+| PTC_exon_number | Integer | Exon number the PTC occurs in |
+| NMD_escape_rule | Integer | Rule used to escape the NMD pathway (if applicable) |
 
 
 ### chrome
