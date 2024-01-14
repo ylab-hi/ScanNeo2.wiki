@@ -62,8 +62,8 @@ In the prioritization, the output files are generated in `results/<name/of/sampl
 
 | Field         | Value     | Description |
 |--------------|-----------|------------|
-| chrom | The chromosome where the variant is located |
-| start | **1.89**  | 5234       |
+| chrom | String | The chromosome where the variant is located |
+| start | Number | The start position        |
 
 
 
