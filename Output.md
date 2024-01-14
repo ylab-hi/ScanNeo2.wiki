@@ -56,7 +56,7 @@ Note: This is the same format as in
 
 ### INDEL/SNVs
 
-### NEOANTIGEN PRIORITIZATION
+## PRIORITIZATION
 
 In the prioritization, the output files are generated in `results/<name/of/sample>/prioritization/` and include `variant_effects.txt` and individual files for predicted MHC classes (e.g., `mhc-I_neoepitopes.txt` and `mhc-II_neoepitopes.txt`). The former is an intermediate file that contains the variants and their effects on the protein sequence. It can be used as a reference and provides more information about the variants. The following table describes its content.
 
@@ -86,6 +86,13 @@ In the prioritization, the output files are generated in `results/<name/of/sampl
 | NMD_escape_rule | Rule used to escape the NMD pathway (if applicable) |
 
 
+### chrome
+
+### start 
+
+### end 
+
+### gene_id
 
 
 
@@ -98,6 +105,4 @@ In the prioritization, the output files are generated in `results/<name/of/sampl
 
 
 
-
-# Neoantigens
 
