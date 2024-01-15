@@ -87,7 +87,7 @@ In the prioritization, the output files are generated in `results/<name/of/sampl
 
 In addition, the `mhc-I_neoepitopes.txt` is partly redundant to `variant_effects.txt` and contains the following fields:
 
-
+chrom   start   end     allele  gene_id gene_name       transcript_id   source  group   var_type        var_start       wt_epitope_seq  wt_epitope_ic50 wt_epitope_rank mt_epitope_seq     mt_epitope_ic50 mt_epitope_rank vaf     supporting      TPM     agretopicity    NMD     PTC_dist_ejc    PTC_exon_number NMD_escape_rule
 
 
 
