@@ -85,18 +85,8 @@ In the prioritization, the output files are generated in `results/<name/of/sampl
 | PTC_exon_number | Integer | Exon number the PTC occurs in |
 | NMD_escape_rule | Integer | Rule used to escape the NMD pathway (if applicable) |
 
-### chrome
+In addition, the `mhc-I_neoepitopes.txt` is partly redundant to `variant_effects.txt` and contains the following fields:
 
-Chromosome in which the variant occurs. In the case of fusion events, this describes the chromosome of both segments, separated by '|' (e.g., chr1|chr2)
-
-### start 
-
-
-
-
-### end 
-
-### gene_id
 
 
 
