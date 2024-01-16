@@ -3,12 +3,12 @@
 In the following the parameters in the `config.yml` are discussed. In principle, the `config.yml` consists of different blocks.
 
 ## GENERAL
-On the top level, the parameters are applied system-wide when applicable. The include the number of cores (`threads`), the mapping quality (`mapq`), and the average Phred scores (`basequal`). 
+On the top level, the parameters are applied system-wide when applicable. This includes the number of cores (`threads`), the mapping quality (`mapq`), and the average Phred scores (`basequal`). 
 
 ```
 threads: 30
 mapq: 30  
-basequal: 
+basequal: 20
 ```
 
 ## DATA
@@ -38,7 +38,6 @@ The `name` key-value pair contains the name of the sample. This is also the name
 In addition, the `custom` block allows the (optional) specification of user-defined data. In `variants` predefined variants in VCF format can be provided. The `hlatyping` block 
 
 
-
 ## PRE-PROCESSING
 
 ```
@@ -50,7 +49,7 @@ preproc:
     wsize: 3
 ```
 
-ScanNeo2 provides an optional pre-processing procedure that is only applied on raw sequencing data. Here, `activate: true` enables the pre-processing, that can be combined with a window trimming from the 3'-end with a defined window size (`wsize`).  Other parameters include the minimum length of the sequencing reads (`minlen`). 
+ScanNeo2 provides an optional pre-processing procedure that is only applied to raw sequencing data. Here, `activate: true` enables the pre-processing, that can be combined with a window trimming from the 3'-end with a defined window size (`wsize`).  Other parameters include the minimum length of the sequencing reads (`minlen`). Note: the globally defined base quality is also applied here.
 
 ## ALIGNMENT
 
