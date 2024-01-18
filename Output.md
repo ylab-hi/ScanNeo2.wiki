@@ -1,6 +1,7 @@
 # Output
 
-ScanNeo2 returns its output files in the `results/<name/of/sample>` folder (as specified in the config file) with the following structure:
+ScanNeo2 returns its output files in the `results/<name/of/sample>` folder (as specified in the config file). The final output is located within `prioritization`.
+
 ```
 results/<name/of/sample>
   - dnaseq
@@ -53,16 +54,13 @@ Note: This is the same format as in
 
 ## VARIANT CALLING
 
-ScanNeo2 calls different variants (according to the configuration) and then collects the results in VCF in the folder `results/<name/of/sample>/variants/` (except for gene fusion events). 
-
+ScanNeo2 calls different variants (according to the configuration) and then collects the results in VCF in the folder `results/<name/of/sample>/variants/` (except for gene fusion events). This can be helpful to gain insights into the variants of each type.
 
 ### ALTERNATIVE SPLICING
 
 ### EXITRON
 
-In the exitron calling the results are stored within `results/<name/of/sample>/rnaseq/exitron/`. Most importantly, ScanExitron generates the <group>.exitron file which contains all the predicted exitron events. Please consult [ScanExitron](https://github.com/ylab-hi/ScanExitron) for a detailed description of the data fields. In addition, the intermediate results (*.janno) are also kept. ScanNeo2 takes the output of ScanExitron and first converts it into VCF (`<group>_exitron.vcf`). In the next step, this file is augmented with information about the <group> and source (`exitron`), which is stored in the keys GRP and SRC of the INFO field, respectively. For this, ScanNeo2 generates the file 
-`<group>_exitrons_augmented.vcf`. Finally, the files are sorted (`<group>_exitrons.vcf.gz`), and merged into `results/<name/of/sample>/variants/exitrons.vcf.gz`.
-
+Exitron events are called using [ScanExitron](https://github.com/ylab-hi/ScanExitron) and the results are stored in `results/<name/of/sample>/rnaseq/exitron/`. Most importantly, ScanExitron generates the <group>.exitron file which contains all the predicted exitron events. Please consult [ScanExitron](https://github.com/ylab-hi/ScanExitron) for a detailed description of the data fields. In addition, the intermediate results (*.janno) are also kept. ScanNeo2 takes the output of ScanExitron and first converts it into VCF (`<group>_exitron.vcf`). In the next step, this file is augmented with information about the <group> and source (`exitron`), which is stored in the keys GRP and SRC of the INFO field, respectively. For this, the file `<group>_exitrons_augmented.vcf` is generated. Finally, the files are sorted (`<group>_exitrons.vcf.gz`), and merged into `results/<name/of/sample>/variants/exitrons.vcf.gz`.
 
 ### INDEL/SNVs
 
