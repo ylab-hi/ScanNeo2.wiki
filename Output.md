@@ -34,12 +34,12 @@ This folder contains the results of the HLA genotyping. Here, the files `mhc-I.t
 
 e.g., 
 ```
-HLA-A*68:01
-HLA-B*15:07
-HLA-C*07:04
-HLA-A*02:01
-HLA-C*03:03
-HLA-B*44:02
+custom    HLA-A*68:01
+custom    HLA-B*15:07
+custom    HLA-C*07:04
+custom    HLA-A*02:01
+custom    HLA-C*03:03
+custom    HLA-B*44:02
 ```
 
 Note: This is the same format as in 
