@@ -53,6 +53,9 @@ Note: This is the same format as in
 
 ## VARIANT CALLING
 
+ScanNeo2 calls different variants (according to the configuration) and then collects the results in VCF in the folder `results/<name/of/sample>/variants/` (except for gene fusion events). 
+
+
 ### ALTERNATIVE SPLICING
 
 ### EXITRON
