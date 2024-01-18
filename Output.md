@@ -18,8 +18,10 @@ results/<name/of/sample>
   - variants
   - annotation
   - hla
-  - priorization
+  - prioritization
 ```
+
+In these folders, 
 
 
 ## PRE-PROCESSING
@@ -53,6 +55,14 @@ Note: This is the same format as in
 ### ALTERNATIVE SPLICING
 
 ### EXITRON
+
+In the exitron calling the results are stored within `results/<name/of/sample>/rnaseq/exitron/`. Most importantly, ScanExitron generates 
+
+
+
+ and consist of <group>.exitron 
+
+
 
 ### INDEL/SNVs
 
