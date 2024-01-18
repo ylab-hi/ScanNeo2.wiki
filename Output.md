@@ -21,10 +21,11 @@ results/<name/of/sample>
   - prioritization
 ```
 
-In these folders, 
-
+Note: the final results are located in the prioritization folder. In addition, these individual folders contain separate results for each <group> (as specified in the configuration file) but are merged in later stages of ScanNeo2. 
 
 ## PRE-PROCESSING
+
+
 
 ### Quality Control
 
@@ -56,12 +57,8 @@ Note: This is the same format as in
 
 ### EXITRON
 
-In the exitron calling the results are stored within `results/<name/of/sample>/rnaseq/exitron/`. Most importantly, ScanExitron generates 
-
-
-
- and consist of <group>.exitron 
-
+In the exitron calling the results are stored within `results/<name/of/sample>/rnaseq/exitron/`. Most importantly, ScanExitron generates the <group>.exitron file which contains all the predicted exitron events. Please consult [ScanExitron](https://github.com/ylab-hi/ScanExitron) for a detailed description of the data fields. In addition, the intermediate results (*.janno) are also kept. ScanNeo2 takes the output of ScanExitron and first converts it into VCF (`<group>_exitron.vcf`). In the next step, this file is augmented with information about the <group> and source (`exitron`), which is stored in the keys GRP and SRC of the INFO field, respectively. For this, ScanNeo2 generates the file 
+`<group>_exitrons_augmented.vcf`. Finally, the files are sorted (`<group>_exitrons.vcf.gz`), and merged into `results/<name/of/sample>/variants/exitrons.vcf.gz`.
 
 
 ### INDEL/SNVs
