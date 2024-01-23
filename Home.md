@@ -1,6 +1,6 @@
 # What is Scanneo2
 
-Scanneo2 is a snakemake workflow for detecting neoantigens from multiple sources. These include
+Scanneo2 is a snakemake workflow for detecting neoantigens from multiple sources. These include alternative splicing, exitron splicing, gene fusion, indels, and SNVs. 
 
 
 # Installation & Usage
