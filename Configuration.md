@@ -1,6 +1,6 @@
 # Config File
 
-In the following the parameters in the `config.yml` are discussed. In principle, the `config.yml` consists of different blocks. In principle, ScanNeo2 always utilizes the config.yml in `config/config.yml`. However, --configfile allows to overwrite 
+In the following the parameters in the `config.yml` are discussed. In principle, the `config.yml` consists of different blocks. ScanNeo2 always utilizes the `config.yml` that is located in `config/config.yml`. However, the option `--configfile` allows specifying custom config files. It is to be noted that merely overwrites the `config/config.yml` and should therefore include all parameters to prevent using settings from multiple config files.
 
 ## GENERAL
 On the top level, the parameters are applied system-wide when applicable. This includes the number of cores (`threads`), the mapping quality (`mapq`), and the average Phred scores (`basequal`). 
