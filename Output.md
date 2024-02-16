@@ -46,7 +46,10 @@ custom    HLA-C*03:03
 custom    HLA-B*44:02
 ```
 
-Note: This is the same format as in 
+Note: `custom` corresponds to the 
+
+
+This is the same format as in 
 
 
 
