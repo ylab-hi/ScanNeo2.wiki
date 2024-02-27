@@ -35,10 +35,18 @@ data:
 ```
 The `name` key-value pair contains the name of the sample. This is also the name of the folder in which the analysis results are stored (e.g., `results/<name/of/sample>`). The blocks `dnaseq` and `rnaseq` specify the paths to the sequencing reads. In the `<group1>:<path/to/dnaseq/data>` key-value pair, the path to the DNA-seq data is defined. This can be either in `.bam` or `.fastq`. In the case of paired-end reads, forward and reverse read need to be separated by space. Similarly, `rnaseq: <path/to/rnaseq/data>` defines the RNA-seq data. `Scanneo2` allows to specify multiple samples, using the same identation within the `dnaseq` or `rnaseq` blocks (e.g., <group1>). These can correspond to readgroups or conditions. However, these need to be unique. In addition, `normal` allows to specify normal samples but is not used currently. Multiple `normal` samples can be separated by spaces. `Scanneo2` operates on both RNA-seq and DNA-seq, but in principle also works with either DNA-seq or RNA-seq data. However, providing only DNA-seq data is restricted to detecting indels and SNVs. 
 
-In addition, the `custom` block allows the (optional) specification of user-defined data. In `variants` predefined variants in VCF format can be provided. In the `hlatyping` property, user-defined class I (`MHC-I`) and class II (`MHC-II`) alleles can be provided in tab-delimited format. See the [hla section](https://github.com/ylab-hi/ScanNeo2/wiki/Output#hla) in the output wiki page for more information.
+In addition, the `custom` block allows the (optional) specification of user-defined data. 
+
+In `variants` predefined variants in VCF format can be provided. When available ScanNeo2 utilizes specific INFO keys, which are used in the [results](https://github.com/ylab-hi/ScanNeo2/wiki/Output#prioritization). These include `AO`, `DP`, `AF` which correspond to the observed alleles (supporting reads), the depth of the variant, and the variant allele frequency, respectively. 
+
+In the `hlatyping` property, user-defined class I (`MHC-I`) and class II (`MHC-II`) alleles can be provided in tab-delimited format. See the [hla section](https://github.com/ylab-hi/ScanNeo2/wiki/Output#hla) in the output wiki page for more information.
+
+Note: The `custom` block allows to specify *additional* information for the analysis. In other words, ScanNeo2 utilizes these files to augment the actual analysis, unless other options are deactivated (e.g., hlatyping, indel,...).
 
 
-Note: The `custom` block allows to specify *additional* information for the analysis. In other words, ScanNeo2 utilizes these files to augment the actual analysis, unless other options are deactivated (e.g., hlatyping).
+
+
+As the provided VCF (that includes the variants) is included
 
 ## PRE-PROCESSING
 
