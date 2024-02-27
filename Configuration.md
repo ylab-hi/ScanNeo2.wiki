@@ -41,14 +41,6 @@ In `variants` predefined variants in VCF format can be provided. When available 
 
 In the `hlatyping` property, user-defined class I (`MHC-I`) and class II (`MHC-II`) alleles can be provided in tab-delimited format. See the [hla section](https://github.com/ylab-hi/ScanNeo2/wiki/Output#hla) in the output wiki page for more information.
 
-In the readgroups, 
-```
-@RG     ID:C1DVP.2      PL:illumina     PU:n    LB:Solexa-131764        SM:LNCaP clone FGC
-@RG     ID:C1DVP.3      PL:illumina     PU:n    LB:Solexa-131764        SM:LNCaP clone FGC
-@RG     ID:C1DVP.4      PL:illumina     PU:n    LB:Solexa-131764        SM:LNCaP clone FGC
-﻿...
-```
-
 It is to be noted that the `custom` block allows to specify *additional* information for the analysis. In other words, ScanNeo2 utilizes these files to augment the actual analysis, unless other options are deactivated (e.g., hlatyping, indel,...)
 
 
