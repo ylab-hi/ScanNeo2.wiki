@@ -61,13 +61,15 @@ ScanNeo2 provides an optional pre-processing procedure that is only applied to r
 
 ```
 align:
-  minovlps: 10
   chimsegmin: 20
   chimoverhang: 10
   chimmax: 50
   chimmaxdrop: 30
 
 ```
+
+In principle, the alignment procedure is done differently for DNA- and RNA-seq data. In the case of DNA-seq, the reads are directly aligned using BWA. For RNA-seq data, the sequencing reads are first aligned using STAR. Here, the `chimsegmin` options defines ﻿the minimum length of a chimeric segment to be called as such. 
+
 
 ## VARIANT CALLING
 
