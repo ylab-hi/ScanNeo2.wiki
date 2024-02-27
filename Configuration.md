@@ -68,7 +68,7 @@ align:
 
 ```
 
-In principle, the alignment procedure is done differently for DNA- and RNA-seq data. In the case of DNA-seq, the reads are directly aligned using BWA. For RNA-seq data, the sequencing reads are first aligned using STAR. Here, the `chimsegmin` options defines ﻿the minimum length of a chimeric segment to be called as such. 
+In principle, the alignment procedure is done differently for DNA- and RNA-seq data. In the case of DNA-seq, the reads are directly aligned using BWA. For RNA-seq data, the sequencing reads are first aligned using STAR followed by realignment with BWA. The reason for that is the variant calling on the transcriptome (e.g., gene fusion, alternative splicing, exitron) which requires splice-aware alignments. Here, the `chimsegmin` options defines ﻿the minimum length of a chimeric segment to be called as such. 
 
 
 ## VARIANT CALLING
