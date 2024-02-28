@@ -78,9 +78,9 @@ In principle, the alignment procedure is done differently for DNA- and RNA-seq d
 | `chimScoreDropMax` | max drop (difference) of the chimeric score (the sum of scores of all chimeric segments) from the read length |
 | `chimScoreSeparation` | minimum difference (separation) between the best chimeric score and the next one |
 
-
-
 ## VARIANT CALLING
+
+Each module in the variant calling can be switched on/off using the `activate` (`true` or `false`) property. 
 
 ### ALTERNATIVE SPLICING
 
@@ -91,6 +91,20 @@ altsplicing:
   iterations: 5 
   edgelimit: 250  
 ```
+
+`confidence` determines how strongly input alignments are filtered before new nodes and edges are added to the splicing graphs. There are four confidence levels, with confidence increasing from 0 to 3. `iterations` add new intron edges into the splicing a certain number of times. Increasing the value increases the sensitivity, but also the runtime. Shouldn't be set lower than 5. `edgelimit` sets an upper boundary for the maximum number of edges (to reduce its complexity) and limit the runtime.
+
+| Parameter | Value | Description |
+| --------- | ----- | ----------- |
+| confidence | 0-3 | Confidence Interval for the SplAdder with 0 the lowest and 3 the highest confidence |
+| iterations | 5- | Number of iterations to add new intron edges into the splicing graph |
+| edgelimit | 250- | Limit the number of edges in the splicing graph |
+
+
+Please refer to the [SplAdder documentation](https://spladder.readthedocs.io/en/latest/spladder_modes.html) for more details.
+
+
+
 
 ### EXITRON SPLICING
 ```
