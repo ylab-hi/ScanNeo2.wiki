@@ -96,9 +96,9 @@ altsplicing:
 
 | Parameter | Value | Description |
 | --------- | ----- | ----------- |
-| confidence | 0-3 | Confidence Interval for the SplAdder with 0 the lowest and 3 the highest confidence |
-| iterations | 5- | Number of iterations to add new intron edges into the splicing graph |
-| edgelimit | 250- | Limit the number of edges in the splicing graph |
+| `confidence` | 0-3 | Confidence Interval for the SplAdder with 0 the lowest and 3 the highest confidence |
+| `iterations` | 5- | Number of iterations to add new intron edges into the splicing graph |
+| `edgelimit` | 250- | Limit the number of edges in the splicing graph |
 
 
 Please refer to the [SplAdder documentation](https://spladder.readthedocs.io/en/latest/spladder_modes.html) for more details.
