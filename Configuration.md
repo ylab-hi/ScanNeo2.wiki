@@ -61,14 +61,25 @@ ScanNeo2 provides an optional pre-processing procedure that is only applied to r
 
 ```
 align:
-  chimsegmin: 20
-  chimoverhang: 10
-  chimmax: 50
-  chimmaxdrop: 30
-
+  chimSegmentMin: 20
+  chimScoreMin: 10
+  chimJunctionOverhangMin: 10
+  chimScoreDropMax: 30
+  chimScoreSeparation: 10
 ```
 
-In principle, the alignment procedure is done differently for DNA- and RNA-seq data. In the case of DNA-seq, the reads are directly aligned using BWA. For RNA-seq data, the sequencing reads are first aligned using STAR followed by realignment with BWA. The reason for that is the variant calling on the transcriptome (e.g., gene fusion, alternative splicing, exitron) which requires splice-aware alignments. Here, the `chimsegmin` options defines ﻿the minimum length of a chimeric segment to be called as such. 
+In principle, the alignment procedure is done differently for DNA- and RNA-seq data. In the case of DNA-seq, the reads are directly aligned using BWA. For RNA-seq data, the sequencing reads are first aligned using STAR followed by realignment with BWA. The reason for that is the variant calling on the transcriptome (e.g., gene fusion, alternative splicing, exitron) which requires splice-aware alignments. Consequently, the parameters in this section control the chimeric alignments and are identical to STAR v2.7.10b. Please refer to the [STAR manual](https://github.com/alexdobin/STAR/blob/STAR_2.7.10b_alpha_230301/doc/STARmanual.pdf) for details. 
+
+`chimSegmentMin` - minimum length of chimeric segment length, if ==0, no chimeric output
+`chimScoreMin` - minimum total (summed) score of the chimeric segments
+`chimJunctionOverhangMin` - minimum overhang for a chimeric junction
+`chimScoreDropMax` - max drop (difference) of the chimeric score (the sum of scores of all chimeric segments) from the read length
+`chimScoreSeparation` - minimum difference (separation) between the best chimeric score and the next one
+
+
+
+
+
 
 
 ## VARIANT CALLING
