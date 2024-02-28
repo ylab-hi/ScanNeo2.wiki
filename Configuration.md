@@ -92,7 +92,7 @@ altsplicing:
   edgelimit: 250  
 ```
 
-`confidence` determines how strongly input alignments are filtered before new nodes and edges are added to the splicing graphs. There are four confidence levels, with confidence increasing from 0 to 3. `iterations` add new intron edges into the splicing a certain number of times. Increasing the value increases the sensitivity, but also the runtime. Shouldn't be set lower than 5. `edgelimit` sets an upper boundary for the maximum number of edges (to reduce its complexity) and limit the runtime.
+In the detection of alternative splicing events, the parameter `confidence` determines how strongly input alignments are filtered before new nodes and edges are added to the splicing graphs. There are four confidence levels, with confidence increasing from 0 to 3. `iterations` add new intron edges into the splicing a certain number of times. Increasing the value increases the sensitivity, but also the runtime. Shouldn't be set lower than 5. `edgelimit` sets an upper boundary for the maximum number of edges (to reduce its complexity) and limit the runtime.
 
 | Parameter | Value | Description |
 | --------- | ----- | ----------- |
@@ -100,11 +100,7 @@ altsplicing:
 | `iterations` | 5- | Number of iterations to add new intron edges into the splicing graph |
 | `edgelimit` | 250- | Limit the number of edges in the splicing graph |
 
-
 Please refer to the [SplAdder documentation](https://spladder.readthedocs.io/en/latest/spladder_modes.html) for more details.
-
-
-
 
 ### EXITRON SPLICING
 ```
@@ -113,6 +109,14 @@ exitronsplicing:
   ao: 3  
   pso: 0.05  
 ```
+
+In the exitron splicing, the reported exitrons are controlled by `ao` (allele observed) and `pso` (percent spliced in). The former describes the minimum number of reads that support the exitron, and the latter the minimum cutoff for the exon-exclusion rate. In other words, the ratio of the relative abundance of all isoforms missing a certain exon over the relative abundance of all isoforms of the gene missing the exon.
+
+| Parameter | Value | Description |
+| --------- | ----- | ----------- |
+| ao | 1- | Minimum number of supporting reads for an exitron event |
+| pso | 0- | Minimum cutoff for the percent spliced out index | 
+
 
 ### GENE FUSION
 ```
@@ -160,11 +164,13 @@ hlatyping:
 
 ## PRIORITIZATION
 
+```
 prioritization:
   class: I # I, II or BOTH
   lengths:
     MHC-I: 8,9,10,11
     MHC-II: 13,14,15
+```
 
 
 
