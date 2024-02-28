@@ -114,8 +114,8 @@ In the exitron splicing, the reported exitrons are controlled by `ao` (allele ob
 
 | Parameter | Value | Description |
 | --------- | ----- | ----------- |
-| ao | 1- | Minimum number of supporting reads for an exitron event |
-| pso | 0- | Minimum cutoff for the percent spliced out index | 
+| ao | 0- | Minimum number of supporting reads for an exitron event |
+| pso | 0.0-1.0 | Minimum cutoff for the percent spliced out index | 
 
 
 ### GENE FUSION
