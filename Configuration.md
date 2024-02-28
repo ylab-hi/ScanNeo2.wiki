@@ -147,8 +147,25 @@ indel:
 ## HLA GENOTYPING
 ```
 hlatyping:
-  mode: RNA  # DNA, RNA or BOTH
+  class: I # I, II or BOTH
+  # the mode (origin) for the genotyping of each class (comma-separated list)
+  MHC-I_mode: RNA # DNA, RNA, custom (if empty alleles have to be specified in custom)
+  MHC-II_mode: RNA # DNA, RNA, custom (if empty alleles have to be specified in custom)
+  # specific path for class II hlatyping (only required when class: II, or BOTH)
+  freqdata: ./hlahd_files/freq_data/ 
+  split: ./hlahd_files/HLA_gene.split.txt
+  dict: ./hlahd_files/dictionary/
+
 ```
+
+## PRIORITIZATION
+
+prioritization:
+  class: I # I, II or BOTH
+  lengths:
+    MHC-I: 8,9,10,11
+    MHC-II: 13,14,15
+
 
 
 
