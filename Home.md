@@ -15,6 +15,7 @@ Simply, run
 mamba env create --file https://raw.githubusercontent.com/ylab-hi/ScanNeo2/main/environment.yml
 mamba activate scanneo2
 ```
+Note: The exitron module in ScanNeo2 requires `apptainer` (formerly `singularity`) which needs to be installed. If this is not provided (as usually on HPC systems), the `environment_apptainer.yml` can be used for that. If the exitron module is deactivated (activate: false), `apptainer` is not required. 
 
 In the following Scanneo2 needs to be deployed. For that, create a working directory and enter it, e.g.
 
@@ -28,6 +29,12 @@ Now the workflow needs to be deployed which can be done using
 ```
 git clone recurse-submodules https://github.com/ylab-hi/scanneo2 
 ```
+
+
+
+
+
+
 
 ## Configuration
 
