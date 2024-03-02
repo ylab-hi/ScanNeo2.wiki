@@ -47,8 +47,9 @@ Given that the workflow has been properly deployed and configured, it can be exe
 For running the workflow while deploying any necessary software via conda (using the [Mamba package manager](https://github.com/mamba-org/mamba) by default), run Snakemake with
 
 ```
-snakemake --cores all --use-conda --use-singularity
+snakemake --cores all --software-deployment-method conda apptainer 
 ```
+Note: The `apptainer` option is only required when the exitron calling is activate (see above). 
 
 Snakemake will automatically detect the main Snakefile in the workflow subfolder and execute the workflow module that has been defined by the deployment
 
