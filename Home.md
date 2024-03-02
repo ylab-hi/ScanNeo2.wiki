@@ -30,15 +30,11 @@ Now the workflow needs to be deployed which can be done using
 git clone recurse-submodules https://github.com/ylab-hi/scanneo2 
 ```
 
-
-
-
-
-
-
 ## Configuration
 
-To configure this workflow, modify [config/config.yaml](https://github.com/ylab-hi/ScanNeo2/blob/main/config/config.yaml) according to your needs, following the explanations provided in the file. It is to be noted that each parameter can also be specified over the command line. For a detailed description of the parameters, please refer to section about the [configuration](https://github.com/ylab-hi/ScanNeo2/wiki/Configuration) in the wiki. Different locations of configuration files can be specified using `--configfile config.yaml`. In addition, the paramters can also be specified using the command line such as `--config parameter=value`. 
+To configure this workflow, modify [config/config.yaml](https://github.com/ylab-hi/ScanNeo2/blob/main/config/config.yaml) according to your needs, following the explanations provided in the file. It is to be noted that each parameter can also be specified over the command line. For a detailed description of the parameters, please refer to section about the [configuration](https://github.com/ylab-hi/ScanNeo2/wiki/Configuration) in the wiki. Different locations of configuration files can be specified using `--configfile config.yaml`. 
+
+In addition, the parameters can also be specified using the command line such as `--config parameter=value`. This is not recommended as this can be done on the top-level. 
 
 ## Usage
 
