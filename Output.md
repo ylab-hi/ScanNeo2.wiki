@@ -69,7 +69,12 @@ Exitron events are called using [ScanExitron](https://github.com/ylab-hi/ScanExi
 
 ## PRIORITIZATION
 
-In the prioritization, the output files are generated in `results/<name/of/sample>/prioritization/` and include `variant_effects.txt` and individual files for predicted MHC classes (e.g., `mhc-I_neoepitopes.txt` and `mhc-II_neoepitopes.txt`). The former is an intermediate file that contains the variants and their effects on the protein sequence. It can be used as a reference and provides more information about the variants. The following table describes its content.
+In the prioritization, the output files are generated in `results/<name/of/sample>/prioritization/`. These include
+
+
+
+
+ and include `variant_effects.txt` and individual files for predicted MHC classes (e.g., `mhc-I_neoepitopes.txt` and `mhc-II_neoepitopes.txt`). The former is an intermediate file that contains the variants and their effects on the protein sequence. It can be used as a reference and provides more information about the variants. The following table describes its content.
 
 | Field         | Value     | Description |
 |--------------|-----------|------------|
