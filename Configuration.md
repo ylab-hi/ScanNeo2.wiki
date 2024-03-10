@@ -134,9 +134,7 @@ genefusion:
   fraglen: 200 
   maxmismatch: 0.01
 ```
-In the detection of gene fusion events, ScanNeo2 utilizes [`Arriba`](https://arriba.readthedocs.io/en/latest/). Please refer to the tools website for more information. ScanNeo2 allows to specify the following parameters. `maxevalue` is a threshold of the number of supporting reads that could have occurred by chance (E-value). It is to be noted that a high E-value both reports more false positives and increases the runtime dramatically. 
-
-
+In the detection of gene fusion events, ScanNeo2 utilizes [`Arriba`](https://arriba.readthedocs.io/en/latest/). Please refer to the tools website for more information. ScanNeo2 allows to specify the following parameters. `maxevalue` is a cutoff for the the number of supporting reads that are expected to have occurred by chance (e-value). It is to be noted that a high e-value both reports more false positives and increases the runtime dramatically. 
 
 
 ### INDELs/SNVs
