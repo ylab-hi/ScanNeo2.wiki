@@ -134,6 +134,10 @@ genefusion:
   fraglen: 200 
   maxmismatch: 0.01
 ```
+In the detection of gene fusion events, ScanNeo2 utilizes [`Arriba`](https://arriba.readthedocs.io/en/latest/). Please refer to the tools website for more information. ScanNeo2 allows to specify the following parameters. `maxevalue` 
+
+
+
 
 ### INDELs/SNVs
 ```
