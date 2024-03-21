@@ -63,13 +63,45 @@ ScanNeo2 calls different variants (according to the configuration) and then coll
 
 ### EXITRON
 
-Exitron events are called using [ScanExitron](https://github.com/ylab-hi/ScanExitron) and the results are stored in `results/<name/of/sample>/rnaseq/exitron/`. Most importantly, ScanExitron generates the <group>.exitron file which contains all the predicted exitron events. Please consult [ScanExitron](https://github.com/ylab-hi/ScanExitron) for a detailed description of the data fields. In addition, the intermediate results (*.janno) are also kept. ScanNeo2 takes the output of ScanExitron and first converts it into VCF (`<group>_exitron.vcf`). In the next step, this file is augmented with information about the `<group>` and source (`exitron`), which is stored in the keys GRP and SRC of the INFO field, respectively. For this, the file `<group>_exitrons_augmented.vcf` is generated. Finally, the files are sorted (`<group>_exitrons.vcf.gz`), and merged into `results/<name/of/sample>/variants/exitrons.vcf.gz`.
+Exitron events are called using [ScanExitron](https://github.com/ylab-hi/ScanExitron) and the results are stored in `results/<name/of/sample>/rnaseq/exitron/`. Most importantly, ScanExitron generates the <group>.exitron file which contains all the predicted exitron events. Please consult [ScanExitron](https://github.com/ylab-hi/ScanExitron) for a detailed description of the data fields. In addition, the intermediate results (*.janno) are also kept. ScanNeo2 takes the output of ScanExitron and first converts it into VCF (`<group>_exitron.vcf`). In the next step, this file is augmented with information about the `<group>` and source (`exitron`), which is stored in the keys GRP and SRC of the INFO field, respectively. The file `<group>_exitrons_augmented.vcf` is generated for this. Finally, the files are sorted (`<group>_exitrons.vcf.gz`), and merged into `results/<name/of/sample>/variants/exitrons.vcf.gz`.
 
 ### INDEL/SNVs
 
 ## PRIORITIZATION
 
-In the prioritization, the output files are generated in `results/<name/of/sample>/prioritization/`. These include
+In the prioritization, the output files are generated in `results/<name/of/sample>/prioritization/`. For each variant type, this includes the `<variant_type>_variant_effects.tsv` in which the effects of each variant are listed, and for each MHC class the file `<variant_type>_<mhc_class>_neoepitopes.txt` which contains the detected neoepitopes. In addition, `<mhc_class>_neoepitopes_all.txt` contains all detected neoepitopes in one file. 
+
+The folder structure looks this this (if all modules were activated)
+```
+﻿- altsplicing_mhc-I_neoepitopes.txt
+- altsplicing_variant_effects.tsv
+- exitrons_mhc-I_neoepitopes.txt
+- exitrons_variant_effects.tsv
+- fusions_mhc-I_neoepitopes.txt
+- fusions_variant_effects.tsv
+- long.indels_mhc-I_neoepitopes.txt
+- long.indels_variant_effects.tsv
+- somatic.short.indels_mhc-I_neoepitopes.txt
+- somatic.short.indels_variant_effects.tsv
+- somatic.snvs_mhc-I_neoepitopes.txt
+- somatic.snvs_variant_effects.tsv
+- mhc-I_neoepitopes_all.txt                   
+```
+
+
+
+
+
+
+
+
+
+
+
+These include the files 
+
+
+`<vartype>_variant_effects.tsv` and 
 
 
 
