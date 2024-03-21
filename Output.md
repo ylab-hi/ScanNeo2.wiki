@@ -85,7 +85,21 @@ The folder structure looks this this (if all modules were activated)
 - somatic.short.indels_variant_effects.tsv
 - somatic.snvs_mhc-I_neoepitopes.txt
 - somatic.snvs_variant_effects.tsv
-- mhc-I_neoepitopes_all.txt                   
+- mhc-I_neoepitopes_all.txt
+
+﻿- altsplicing_mhc-II_neoepitopes.txt
+- altsplicing_variant_effects.tsv
+- exitrons_mhc-II_neoepitopes.txt
+- exitrons_variant_effects.tsv
+- fusions_mhc-II_neoepitopes.txt
+- fusions_variant_effects.tsv
+- long.indels_mhc-II_neoepitopes.txt
+- long.indels_variant_effects.tsv
+- somatic.short.indels_mhc-II_neoepitopes.txt
+- somatic.short.indels_variant_effects.tsv
+- somatic.snvs_mhc-II_neoepitopes.txt
+- somatic.snvs_variant_effects.tsv
+- mhc-II_neoepitopes_all.txt                     
 ```
 
 
