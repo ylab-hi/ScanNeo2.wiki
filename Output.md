@@ -179,13 +179,14 @@ In addition, the `mhc-I_neoepitopes.txt` is partly redundant to `variant_effects
 | wt_immunogenicity | Float | Immunogenicity score of the wildtype epitope. A higher score indicates a greater probability of eliciting an immune response |
 | mt_immunogenicity | Float | Immunogenicity score of the mutant epitope. A higher score indicates a greater probability of eliciting an immune response |
 | self-similarity | Float | Similarity between the wildtype and mutant epitope. `0` Indicates no similarity or a complete difference between the WT and MT sequences. `1` Indicates perfect similarity, meaning the WT and MT sequences are identical in terms of their k-mer similarities.
-
-
-
-
- self-similarity pathogen_similarity     pathogen_evalue pathogen_bitscore       pathogen_organism       proteome_similarity     proteome_evalue proteome_bitscore       proteome_organism
-
-chrom   start   end     allele  gene_id gene_name       transcript_id   source  group   var_type        var_start       wt_epitope_seq  wt_epitope_ic50 wt_epitope_rank mt_epitope_seq     mt_epitope_ic50 mt_epitope_rank vaf     supporting      TPM     agretopicity    NMD     PTC_dist_ejc    PTC_exon_number NMD_escape_rule
+| pathogen_similarity | |
+| pathogen_evalue | |
+| pathogen_bitscore | |
+| pathogen_organism | |
+| pathogen_similarity | |
+| proteome_evalue | |
+| proteome_bitscore | |
+| proteome_organism | |
 
 # Logs
 
