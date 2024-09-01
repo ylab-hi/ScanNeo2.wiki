@@ -168,7 +168,7 @@ In addition, the `mhc-I_neoepitopes.txt` is partly redundant to `variant_effects
 | mt_epitope_seq | String | mutant sequence of the epitope |
 | mt_epitope_seq_ic50 | Float | binding affinity of the mutant sequence |
 | mt_epitope_rank | Float | rank of the mutant epitope | 
-| vaf | variant allele frequency |
+| vaf | Float | variant allele frequency |
 | supporting | |
 | TPM | Float | Transcripts per Million |
 | agretopicity | Float | agretopicity score defined mt_affinity/wt_affinity |
