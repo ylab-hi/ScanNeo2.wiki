@@ -149,6 +149,32 @@ These include the files
 
 In addition, the `mhc-I_neoepitopes.txt` is partly redundant to `variant_effects.txt` and contains the following fields:
 
+| Field         | Value     | Description |
+|--------------|-----------|------------|
+| chrom | String | Chromosome in which the variant occurs. In the case of fusion events, this describes the chromosome of each segment, separated by `\|` (e.g., `chr1\|chr2`) |
+| start | Integer | Reference position (0-based) of the variant. In the case of fusion events, this describes the start position of each segment, separated by `\|` (e.g., `1341234\|418728`) |
+| end | Integer | End position of the variant |
+| allele | String | HLA allele |
+| gene_id | String | Gene ID the variant occurs in |
+| gene_name | String | Corresponding gene name the variant occurs in |
+| transcript_id | String | Correspond transcript id in the variant occurs in |
+| source | String | The source of the variant (e.g., SNV, Indel,..) | 
+| group | String | The group of the variant |
+| var_type | String | The effect of the variant (e.g., inframe deletion,...) |
+| var_start | Number | 0-based start position of the variant in the annotation |
+| wt_epitope_seq | wildtype sequence of the epitope |
+| wt_epitope_seq_ic50 | binding affinity of the wildtype sequence |
+| wt_epitope_rank | rank of the wildtype epitope | 
+| mt_epitope_seq | mutant sequence of the epitope |
+| mt_epitope_seq_ic50 | binding affinity of the mutant sequence |
+| mt_epitope_rank | rank of the mutant epitope | 
+| vaf | variant allele frequency |
+| supporting | 
+
+
+
+     supporting      TPM     agretopicity    NMD     PTC_dist_ejc    PTC_exon_number NMD_escape_rule wt_immunogenicity       mt_immunogenicity       self-similarity pathogen_similarity     pathogen_evalue pathogen_bitscore       pathogen_organism       proteome_similarity     proteome_evalue proteome_bitscore       proteome_organism
+
 chrom   start   end     allele  gene_id gene_name       transcript_id   source  group   var_type        var_start       wt_epitope_seq  wt_epitope_ic50 wt_epitope_rank mt_epitope_seq     mt_epitope_ic50 mt_epitope_rank vaf     supporting      TPM     agretopicity    NMD     PTC_dist_ejc    PTC_exon_number NMD_escape_rule
 
 # Logs
