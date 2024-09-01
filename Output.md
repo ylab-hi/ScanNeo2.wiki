@@ -101,26 +101,7 @@ The folder structure looks this this (if all modules were activated)
 - somatic.snvs_variant_effects.tsv
 - mhc-II_neoepitopes_all.txt                     
 ```
-
-
-
-
-
-
-
-
-
-
-
-These include the files 
-
-
-`<vartype>_variant_effects.tsv` and 
-
-
-
-
- and include `variant_effects.txt` and individual files for predicted MHC classes (e.g., `mhc-I_neoepitopes.txt` and `mhc-II_neoepitopes.txt`). The former is an intermediate file that contains the variants and their effects on the protein sequence. It can be used as a reference and provides more information about the variants. The following table describes its content.
+These include the files `<vartype>_variant_effects.tsv` and include `variant_effects.txt` and individual files for predicted MHC classes (e.g., `mhc-I_neoepitopes.txt` and `mhc-II_neoepitopes.txt`). The former is an intermediate file that contains the variants and their effects on the protein sequence. It can be used as a reference and provides more information about the variants. The following table describes its content.
 
 | Field         | Value     | Description |
 |--------------|-----------|------------|
@@ -179,7 +160,7 @@ In addition, the `mhc-I_neoepitopes.txt` is partly redundant to `variant_effects
 | wt_immunogenicity | Float | Immunogenicity score of the wildtype epitope. A higher score indicates a greater probability of eliciting an immune response |
 | mt_immunogenicity | Float | Immunogenicity score of the mutant epitope. A higher score indicates a greater probability of eliciting an immune response |
 | self-similarity | Float | Similarity measure between the wildtype and mutant epitope. Float values between 0 and 1. `0` Indicates no similarity or a complete difference between the WT and MT sequences. `1` Indicates perfect similarity, meaning the WT and MT sequences are identical in terms of their k-mer similarities.
-| pathogen_similarity | |
+| pathogen_similarity | Similarity measure between the mutant epitope and known pathogens |
 | pathogen_evalue | |
 | pathogen_bitscore | |
 | pathogen_organism | |
@@ -187,6 +168,8 @@ In addition, the `mhc-I_neoepitopes.txt` is partly redundant to `variant_effects
 | proteome_evalue | |
 | proteome_bitscore | |
 | proteome_organism | |
+
+### Pathogen Similarity 
 
 # Logs
 
