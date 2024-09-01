@@ -169,11 +169,19 @@ In addition, the `mhc-I_neoepitopes.txt` is partly redundant to `variant_effects
 | mt_epitope_seq_ic50 | Float | binding affinity of the mutant sequence |
 | mt_epitope_rank | Float | rank of the mutant epitope | 
 | vaf | variant allele frequency |
-| supporting | 
+| supporting | |
+| TPM | Float | Transcripts per Million |
+| agretopicity | Float | agretopicity score defined mt_affinity/wt_affinity |
+| NMD | String | Indicates if the variant is involved in the nonsense-mediated decay (NMD) pathway |
+| PTC_dist_ejc | Integer | Distance of the premature stop codon (PTC) to the next exon junction |
+| PTC_exon_number | Integer | Exon number the PTC occurs in |
+| NMD_escape_rule | Integer | Rule used to escape the NMD pathway (if applicable) |
+| wt_immunogenicity | Float | Immunogenicity score. A higher score indicates a greater probability of eliciting an immune response |
 
 
 
-     supporting      TPM     agretopicity    NMD     PTC_dist_ejc    PTC_exon_number NMD_escape_rule wt_immunogenicity       mt_immunogenicity       self-similarity pathogen_similarity     pathogen_evalue pathogen_bitscore       pathogen_organism       proteome_similarity     proteome_evalue proteome_bitscore       proteome_organism
+
+wt_immunogenicity       mt_immunogenicity       self-similarity pathogen_similarity     pathogen_evalue pathogen_bitscore       pathogen_organism       proteome_similarity     proteome_evalue proteome_bitscore       proteome_organism
 
 chrom   start   end     allele  gene_id gene_name       transcript_id   source  group   var_type        var_start       wt_epitope_seq  wt_epitope_ic50 wt_epitope_rank mt_epitope_seq     mt_epitope_ic50 mt_epitope_rank vaf     supporting      TPM     agretopicity    NMD     PTC_dist_ejc    PTC_exon_number NMD_escape_rule
 
