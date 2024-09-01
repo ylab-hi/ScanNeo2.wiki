@@ -178,7 +178,7 @@ In addition, the `mhc-I_neoepitopes.txt` is partly redundant to `variant_effects
 | NMD_escape_rule | Integer | Rule used to escape the NMD pathway (if applicable) |
 | wt_immunogenicity | Float | Immunogenicity score of the wildtype epitope. A higher score indicates a greater probability of eliciting an immune response |
 | mt_immunogenicity | Float | Immunogenicity score of the mutant epitope. A higher score indicates a greater probability of eliciting an immune response |
-| self-similarity | Float [0,1] | Similarity between the wildtype and mutant epitope. `0` Indicates no similarity or a complete difference between the WT and MT sequences. `1` Indicates perfect similarity, meaning the WT and MT sequences are identical in terms of their k-mer similarities.
+| self-similarity | Float | Similarity measure between the wildtype and mutant epitope. Float values between 0 and 1. `0` Indicates no similarity or a complete difference between the WT and MT sequences. `1` Indicates perfect similarity, meaning the WT and MT sequences are identical in terms of their k-mer similarities.
 | pathogen_similarity | |
 | pathogen_evalue | |
 | pathogen_bitscore | |
