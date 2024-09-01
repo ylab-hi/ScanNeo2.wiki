@@ -164,10 +164,10 @@ In addition, the `mhc-I_neoepitopes.txt` is partly redundant to `variant_effects
 | var_start | Number | 0-based start position of the variant in the annotation |
 | wt_epitope_seq | String | wildtype sequence of the epitope |
 | wt_epitope_seq_ic50 | Float | binding affinity of the wildtype sequence |
-| wt_epitope_rank | rank of the wildtype epitope | 
-| mt_epitope_seq | mutant sequence of the epitope |
-| mt_epitope_seq_ic50 | binding affinity of the mutant sequence |
-| mt_epitope_rank | rank of the mutant epitope | 
+| wt_epitope_rank | Float | rank of the wildtype epitope | 
+| mt_epitope_seq | String | mutant sequence of the epitope |
+| mt_epitope_seq_ic50 | Float | binding affinity of the mutant sequence |
+| mt_epitope_rank | Float | rank of the mutant epitope | 
 | vaf | variant allele frequency |
 | supporting | 
 
