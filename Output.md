@@ -160,7 +160,7 @@ In addition, the `mhc-I_neoepitopes.txt` is partly redundant to `variant_effects
 | wt_immunogenicity | Float | Immunogenicity score of the wildtype epitope. A higher score indicates a greater probability of eliciting an immune response |
 | mt_immunogenicity | Float | Immunogenicity score of the mutant epitope. A higher score indicates a greater probability of eliciting an immune response |
 | self-similarity | Float | Similarity measure between the wildtype and mutant epitope. Float values between 0 and 1. `0` Indicates no similarity or a complete difference between the WT and MT sequences. `1` Indicates perfect similarity, meaning the WT and MT sequences are identical in terms of their k-mer similarities.
-| pathogen_similarity | Similarity measure between the mutant epitope and known pathogens |
+| pathogen_similarity | Similarity measure between the mutant epitope and known pathogens - more details below |
 | pathogen_evalue | |
 | pathogen_bitscore | |
 | pathogen_organism | |
