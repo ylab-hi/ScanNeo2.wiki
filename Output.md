@@ -172,7 +172,7 @@ In addition, the `mhc-I_neoepitopes.txt` is partly redundant to `variant_effects
 | supporting | |
 | TPM | Float | Transcripts per Million |
 | agretopicity | Float | agretopicity score defined mt_affinity/wt_affinity |
-| NMD | String | Indicates if the variant is involved in the nonsense-mediated decay (NMD) pathway |
+| NMD | String | Indicates if the variant is involved in the nonsense-mediated decay (NMD) pathway - Note: information for this currently only available for gene fusion events |
 | PTC_dist_ejc | Integer | Distance of the premature stop codon (PTC) to the next exon junction |
 | PTC_exon_number | Integer | Exon number the PTC occurs in |
 | NMD_escape_rule | Integer | Rule used to escape the NMD pathway (if applicable) |
