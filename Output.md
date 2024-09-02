@@ -173,7 +173,11 @@ In addition, the `mhc-I_neoepitopes.txt` is partly redundant to `variant_effects
 
 The sequence similarity `ssim` is defined as:
 ```math
-ssim = \frac{\text{identity}}{100}*align_coverage
+ssim = \frac{\text{identity}}{100}*aligncov
+```
+where `alncov` is defined as:
+```math
+aligncov = \frac{\text{length of alignment}}{\text{length of mutant epitope}}
 ```
 
 
