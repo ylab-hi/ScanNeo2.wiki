@@ -175,7 +175,7 @@ The sequence similarity `ssim` is defined as:
 ```math
 ssim = \frac{\text{identity}}{100}*aligncov
 ```
-where `alncov` is defined as:
+where `aligncov` is defined as:
 ```math
 aligncov = \frac{\text{length of alignment}}{\text{length of mutant epitope}}
 ```
