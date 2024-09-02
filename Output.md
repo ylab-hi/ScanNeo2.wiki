@@ -163,11 +163,11 @@ In addition, the `mhc-I_neoepitopes.txt` is partly redundant to `variant_effects
 | pathogen_similarity | Float | Similarity measure between the mutant epitope and known pathogens - more details below |
 | pathogen_evalue | Float | BLAST e-value for the pathogen similarity |
 | pathogen_bitscore | Float | BLAST bitscore for the pathogen similarity |
-| pathogen_organism | String | 
-| pathogen_similarity | Float |
-| proteome_evalue | Float |
-| proteome_bitscore | Float |
-| proteome_organism | String |
+| pathogen_organism | String | Name of the detected (similar) pathogen |
+| pathogen_similarity | Float | Similarity measure between the mutant epitope and the (human) proteome |
+| proteome_evalue | Float | BLAST e-value for the proteome similarity |
+| proteome_bitscore | Float | BLAST bitscore for the proteome similarity |
+| proteome_organism | String | Name/ID of the detected (similar) protein |
 
 ### Pathogen Similarity 
 
