@@ -108,6 +108,7 @@ exitronsplicing:
   activate: true 
   ao: 3  
   pso: 0.05  
+  strand: 1 # 0=unstranded, 1=forward, 2=reverse
 ```
 
 In the exitron splicing, the reported exitrons are controlled by `ao` (allele observed) and `pso` (percent spliced in). The former describes the minimum number of reads that support the exitron, and the latter the minimum cutoff for the exon-exclusion rate. In other words, the ratio of the relative abundance of all isoforms missing a certain exon over the relative abundance of all isoforms of the gene missing the exon.
