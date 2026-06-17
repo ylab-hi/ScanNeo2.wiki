@@ -1,6 +1,6 @@
 # What is Scanneo2
 
-Scanneo2 is a snakemake workflow for detecting neoantigens from multiple sources. These include alternative splicing, exitron splicing, gene fusion, indels, and SNVs. 
+Scanneo2 is a snakemake workflow for detecting neoantigens from multiple sources. These include alternative splicing, exitron splicing, gene fusion, indels, and SNVs. User-supplied VCFs and `(wildtype, mutant)` protein-pair TSVs are also accepted as input, bypassing variant calling and VEP. See the [Configuration](https://github.com/ylab-hi/ScanNeo2/wiki/Configuration#data) page for details. 
 
 
 # Installation & Usage

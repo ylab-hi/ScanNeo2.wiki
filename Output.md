@@ -85,6 +85,8 @@ The folder structure looks this this (if all modules were activated)
 - somatic.short.indels_variant_effects.tsv
 - somatic.snvs_mhc-I_neoepitopes.txt
 - somatic.snvs_variant_effects.tsv
+- custom_protein_mhc-I_neoepitopes.txt
+- custom_protein_variant_effects.tsv
 - mhc-I_neoepitopes_all.txt
 
 ﻿- altsplicing_mhc-II_neoepitopes.txt
@@ -153,7 +155,7 @@ In addition, the `mhc-I_neoepitopes.txt` is partly redundant to `variant_effects
 | supporting | Integer | reads supporting the variant |
 | TPM | Float | Transcripts per Million |
 | agretopicity | Float | agretopicity score defined mt_affinity/wt_affinity |
-| NMD | String | Indicates if the variant is involved in the nonsense-mediated decay (NMD) pathway - Note: information for this currently only available for gene fusion events |
+| NMD | String | Indicates if the variant is involved in the nonsense-mediated decay (NMD) pathway. Populated for all frameshift variants (SNV / short-indel / long-indel / exitron / alt-splicing / fusion). Values: `NMD_variant`, `NMD_escaping_variant`, or empty (`.`) when no PTC can be determined. |
 | PTC_dist_ejc | Integer | Distance of the premature stop codon (PTC) to the next exon junction |
 | PTC_exon_number | Integer | Exon number the PTC occurs in |
 | NMD_escape_rule | Integer | Rule used to escape the NMD pathway (if applicable) |
@@ -163,11 +165,11 @@ In addition, the `mhc-I_neoepitopes.txt` is partly redundant to `variant_effects
 | pathogen_similarity | Float | Similarity measure between the mutant epitope and known pathogens - more details below |
 | pathogen_evalue | Float | BLAST e-value for the pathogen similarity |
 | pathogen_bitscore | Float | BLAST bitscore for the pathogen similarity |
-| pathogen_organism | String | Name of the detected (similar) pathogen |
+| pathogen | String | Name of the detected (similar) pathogen |
 | proteome_similarity | Float | Similarity measure between the mutant epitope and the (human) proteome |
 | proteome_evalue | Float | BLAST e-value for the proteome similarity |
 | proteome_bitscore | Float | BLAST bitscore for the proteome similarity |
-| proteome_organism | String | Name/ID of the detected (similar) protein |
+| protein | String | Name/ID of the detected (similar) protein |
 
 ### pathogen/proteome similarity 
 
