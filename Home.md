@@ -1,3 +1,5 @@
+> 📘 **The canonical ScanNeo2 documentation has moved to [ylab-hi.github.io/ScanNeo2](https://ylab-hi.github.io/ScanNeo2/).** This wiki is kept as a fallback and is not actively maintained — please update bookmarks and report any issue against the new site.
+
 # What is Scanneo2
 
 Scanneo2 is a snakemake workflow for detecting neoantigens from multiple sources. These include alternative splicing, exitron splicing, gene fusion, indels, and SNVs. User-supplied VCFs and `(wildtype, mutant)` protein-pair TSVs are also accepted as input, bypassing variant calling and VEP. See the [Configuration](https://github.com/ylab-hi/ScanNeo2/wiki/Configuration#data) page for details. 
